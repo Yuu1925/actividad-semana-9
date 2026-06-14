@@ -1,0 +1,19 @@
+Es muy importante que las plataformas tecnológicas que usan las comunidades
+funcionen de manera estable y segura en un servidor, porque de ello depende
+que los usuarios puedan acceder a los servicios en cualquier momento.
+
+Cuando una comunidad depende de una plataforma digital para registrar
+reportes, consultar información o participar en procesos, una caída del
+servidor puede interrumpir actividades importantes y generar desconfianza
+en la tecnología.
+
+Un servidor estable garantiza que los datos estén disponibles, que las
+solicitudes se procesen correctamente y que la información no se pierda.
+La seguridad del servidor también es fundamental para proteger los datos
+de los usuarios y evitar accesos no autorizados.
+
+En departamentos como el mio (Chocó), donde la conectividad puede llegar a ser limitada,
+es aún más importante que cuando el servidor esté disponible funcione
+de forma confiable. Por eso aprender a ejecutar, monitorear y mantener
+un servidor es una habilidad esencial para quienes desarrollan plataformas y de los que
+nos estamos formarnos para hacerlo, para poder brindar un buen servicio a nuestras comunidades

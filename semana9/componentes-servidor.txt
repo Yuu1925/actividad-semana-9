@@ -1,0 +1,24 @@
+1. Sistema operativo:
+Es el software base que permite que el servidor funcione. En este caso
+usamos Linux a través de GitHub Codespaces, que administra los recursos
+del sistema como memoria, procesos y archivos.
+
+2. Node.js:
+Es el entorno de ejecución que permite correr código JavaScript fuera
+del navegador. Sin Node.js no sería posible ejecutar el archivo server.js
+ni levantar el servidor.
+
+3. Aplicación server.js:
+Es el archivo principal que contiene la lógica del servidor. Define las
+rutas disponibles, qué responder en cada una y en qué puerto escuchar
+las solicitudes de los usuarios.
+
+4. Puerto:
+Es el canal de comunicación por donde el servidor recibe las solicitudes.
+En esta actividad usamos el puerto 3000, lo que significa que el servidor
+está escuchando en esa dirección específica dentro del sistema.
+
+5. Logs:
+Son los registros de actividad del servidor. Permiten saber qué está
+pasando en el sistema, detectar errores y monitorear el comportamiento
+del servidor mientras está en ejecución.
